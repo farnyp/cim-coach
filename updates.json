@@ -3093,6 +3093,25 @@
      }
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-11-28T22:20:00Z-sat28-run",
+   "activities": [
+    {
+     "stravaId": "21157627046",
+     "date": "2026-11-28",
+     "kind": "run",
+     "title": "Run/walk 6 × (4/2)",
+     "km": 4.61,
+     "movingTime": 2280,
+     "avgHr": 128,
+     "maxHr": 164,
+     "status": "done",
+     "coach": "Reps 1–5: 4:00 each @ ~6:40–6:50/km, HR 125–138, cadence 172. Rep 6 split by lap press and ran ~5 min, finishing up Johnston St (~7%, +30 m) — HR 155, peak 164. 25 min running total. Hill + extra minute = harder than prescribed; next step waits on tomorrow morning's foot reading."
+    }
+   ]
   }
  ]
 }
