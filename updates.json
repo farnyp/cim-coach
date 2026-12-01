@@ -3341,6 +3341,34 @@
      "body": "Francis's stated race pace. Return-to-run reps so far 6:27–6:43 at HR ~140; nothing faster yet. Introduced gradually: Sun 6 Dec last 2 of 6 × 1 km @ 5:45; Tue 8 Dec 4 of 8 @ 5:45; Sat 12 Dec half sim all 1 km legs @ 5:45 after stations. Confirm or adjust from the sim."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-02T01:05:00Z-pace-not-hr",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-06",
+      "kind": "run"
+     },
+     "details": "Sacramento.\n5 min walk first\n6 × (1 km run / 2 min walk)\nreps 1–4 easy (6:30–7:00/km) · reps 5–6 @ 5:45/km — first taste of race pace\njudge the 5:45 reps by pace held, cadence and form — not HR"
+    },
+    {
+     "match": {
+      "pid": "15-1-13"
+     },
+     "details": "5 min walk first\n8 × (1 km run / 2 min walk) — the full race running load\nodd reps easy (HR ≤165) · even reps @ 5:45/km (pace governs, not HR)\nflat"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-01-pace-not-hr",
+     "date": "2026-12-01",
+     "title": "Race-pace reps judged by pace, not HR",
+     "body": "Retracted the 'HR under ~160' criterion for 5:45 reps — it contradicts the standing rule that pace governs race-specific work. Criteria: 5:45 held to the last rep, cadence ≥170, next-morning foot ≤1."
+    }
+   ]
   }
  ]
 }
