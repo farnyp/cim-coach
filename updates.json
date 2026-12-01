@@ -3197,6 +3197,112 @@
      "body": "Plan had 6×(4/1) → 4×(8/1) → 3×(10/1) inside five days — rep length doubling twice. Thu now 5×(5/1); Sat run removed so Sun HYROX A (with 2 × 1 km runs) isn't a back-to-back run day. Pulls added to Wed after an all-push Monday."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-02T00:50:00Z-sacramento",
+   "activities": [
+    {
+     "stravaId": "21195748348",
+     "date": "2026-12-01",
+     "kind": "run",
+     "title": "Run/walk 6 × (4/1)",
+     "km": 4.2,
+     "movingTime": 1809,
+     "avgHr": 139,
+     "maxHr": 156,
+     "status": "done",
+     "coach": "Six reps all 4:00, pace 6:43 → 6:27/km, HR 132 → 144, cadence 172–175. Walks a true 1:00. Clean and controlled — the shorter walk cost ~5 bpm, nothing more. Skipped the 5 min walk-in; do it next time."
+    }
+   ],
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-2-17"
+     },
+     "title": "HYROX B — stations + pull",
+     "details": "Ski 1000 m race pace → 2 min easy, × 3\nRow 1000 m race pace → 2 min easy, × 2\nWall balls 100 for time (heels down, 6 kg)\n10 min steady bike\n\nPULL (owed from Monday)\nweighted pull-ups 3 × 6 · cable row 3 × 10 · face pulls 2 × 15\n\nno lower block — legs get Friday"
+    },
+    {
+     "match": {
+      "pid": "14-4-20"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "date": "2026-12-04",
+     "title": "HYROX A — full sim, bike legs",
+     "details": "Moved up — Sacramento Sat–Mon.\n8 rounds, every run leg on the bike (~4 min hard each)\nfull race distances: Ski 1000 · Sled push 50 · Sled pull 50 · BBJ 80 · Row 1000 · Farmers 200 · Sandbag lunges 100 · Wall balls 100\nlog round splits — compare to 84:35 (21 Nov)"
+    },
+    {
+     "match": {
+      "pid": "14-5-22"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "date": "2026-12-06",
+      "kind": "run"
+     },
+     "create": 1,
+     "date": "2026-12-06",
+     "kind": "run",
+     "title": "Run/walk — 6 × (6 min / 2 min)",
+     "plannedKm": 5.8,
+     "zones": [
+      1,
+      2
+     ],
+     "details": "Sacramento.\n5 min walk first\n6 × (6 min run / 2 min walk) — each 6 min ≈ one race 1 km\nflat · easy, 6:30–7:00/km · HR ≤165 (slow the late reps if it climbs past)"
+    },
+    {
+     "match": {
+      "pid": "15-0-11"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "pid": "15-0-12"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "pid": "15-1-13"
+     },
+     "title": "HYROX run pattern — 8 × (6 min / 2 min)",
+     "plannedKm": 7.5,
+     "details": "5 min walk first\n8 × (6 min run / 2 min walk) — the full race running load\nflat · easy, 6:30–7:00/km · HR ≤165 (slow the late reps if it climbs past)"
+    },
+    {
+     "match": {
+      "pid": "15-2-14"
+     },
+     "details": "Row 1000 race pace · Farmers 200 m · Sandbag lunges 100 m · Wall balls 100 — one continuous block, log time\n10 min steady bike\n\nPULL (Monday's upper skipped)\nweighted pull-ups 3 × 6 · cable row 3 × 10 · face pulls 2 × 15\nbench 3 × 5 @ 205\n\nLOWER light: leg ext 2 × 10 + iso · seated calf 3 × 12"
+    },
+    {
+     "match": {
+      "pid": "15-3-15"
+     },
+     "title": "Run/walk — 5 × (6 min / 1 min)",
+     "plannedKm": 5.0,
+     "details": "5 min walk first\n5 × (6 min run / 1 min walk) — easy, two days before the half sim\nflat · easy, 6:30–7:00/km · HR ≤165 (slow the late reps if it climbs past)"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-01-sacramento",
+     "date": "2026-12-01",
+     "title": "Sacramento Sat 5–Mon 7 Dec: HYROX A to Friday, run in Sacramento",
+     "body": "No gym Sat–Mon. HYROX A moved to Fri 4 Dec with all bike legs (Thu is a run day — no back-to-back runs yet); Wed loses its lower block so legs are fresh for Fri; Fri steady ride dropped. Sun 6 Dec run 6×(6/2) in Sacramento. Mon 7 Dec off. Tue 8×(6/2); Wed adds bench + pulls for the skipped Monday upper; Thu 5×(6/1) light before Sat half sim."
+    }
+   ]
   }
  ]
 }
