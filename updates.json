@@ -3303,6 +3303,44 @@
      "body": "No gym Sat–Mon. HYROX A moved to Fri 4 Dec with all bike legs (Thu is a run day — no back-to-back runs yet); Wed loses its lower block so legs are fresh for Fri; Fri steady ride dropped. Sun 6 Dec run 6×(6/2) in Sacramento. Mon 7 Dec off. Tue 8×(6/2); Wed adds bench + pulls for the skipped Monday upper; Thu 5×(6/1) light before Sat half sim."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-02T01:00:00Z-race-pace",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-06",
+      "kind": "run"
+     },
+     "title": "Run/walk — 6 × (1 km / 2 min), last 2 @ 5:45",
+     "plannedKm": 6.0,
+     "details": "Sacramento.\n5 min walk first\n6 × (1 km run / 2 min walk)\nreps 1–4 easy (6:30–7:00/km) · reps 5–6 @ 5:45/km — first taste of race pace\nnote HR on the 5:45 reps"
+    },
+    {
+     "match": {
+      "pid": "15-1-13"
+     },
+     "title": "HYROX runs — 8 × (1 km / 2 min), half @ 5:45",
+     "plannedKm": 8.0,
+     "details": "5 min walk first\n8 × (1 km run / 2 min walk) — the full race running load\nodd reps easy · even reps @ 5:45/km\nflat · HR ≤165"
+    },
+    {
+     "match": {
+      "pid": "15-5-18"
+     },
+     "details": "warm-up 1 km easy\n1 km @ 5:45 → Ski 1000\n1 km @ 5:45 → Sled push 50 m\n1 km @ 5:45 → Sled pull 50 m\n1 km @ 5:45 → BBJ 80 m\nlog splits for every run and station — this decides race pace"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-01-race-pace",
+     "date": "2026-12-01",
+     "title": "HYROX run target 5:45/km — hypothesis, tested in stages",
+     "body": "Francis's stated race pace. Return-to-run reps so far 6:27–6:43 at HR ~140; nothing faster yet. Introduced gradually: Sun 6 Dec last 2 of 6 × 1 km @ 5:45; Tue 8 Dec 4 of 8 @ 5:45; Sat 12 Dec half sim all 1 km legs @ 5:45 after stations. Confirm or adjust from the sim."
+    }
+   ]
   }
  ]
 }
