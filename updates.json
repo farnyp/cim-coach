@@ -3416,6 +3416,69 @@
      "coach": "Reps 5:08 / 5:01 / 5:00 / 5:06 / 5:44 (last ran long), pace 7:39 → 6:34/km, cadence 171–174. HR in reps 1–2 (to 177, and 165 while walking) is a wrist-sensor artifact — cold rain, then a 43 bpm drop in 12 s at 11 min. Real HR reps 3–5: 139–140."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T09:05:00Z-trip-off",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "date": "2026-12-06",
+     "title": "HYROX A — full sim, 2 run legs @ 5:45",
+     "details": "8 rounds. Rounds 1 and 5: 1 km run @ 5:45 — first race-pace test. Other 6 rounds: ~4 min hard on the bike.\nfull race distances: Ski 1000 · Sled push 50 · Sled pull 50 · BBJ 80 · Row 1000 · Farmers 200 · Sandbag lunges 100 · Wall balls 100\nlog round splits — compare to 84:35 (21 Nov)\njudge the runs by pace and cadence, not HR"
+    },
+    {
+     "match": {
+      "date": "2026-12-06",
+      "kind": "run"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "date": "2026-12-04",
+      "kind": "bike"
+     },
+     "create": 1,
+     "date": "2026-12-04",
+     "kind": "bike",
+     "title": "Bike — 2 × 15 steady",
+     "details": "2 × 15 min at HR 150–160 / RPE 6, 5 min easy\n15 min warm-up, 10 min cool-down\n(or ~150 W — 140 W ≈ HR 145 last week)"
+    },
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "swim"
+     },
+     "create": 1,
+     "date": "2026-12-05",
+     "kind": "swim",
+     "title": "Swim — easy",
+     "details": "30–40 min easy, drills: catch-up, fingertip drag, 6-kick switch\nlegs stay fresh for Sunday"
+    },
+    {
+     "match": {
+      "date": "2026-12-07",
+      "kind": "bike"
+     },
+     "create": 1,
+     "date": "2026-12-07",
+     "kind": "bike",
+     "title": "Easy ride — 60 min",
+     "details": "Z2, 85–95 rpm, flush the sim out\nno gym (HYROX A the day before)"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-04-trip-off",
+     "date": "2026-12-04",
+     "title": "Sacramento cancelled: HYROX A back to Sunday with two 5:45 run legs",
+     "body": "Fri 2×15 steady bike restored, Sat easy swim, Sun HYROX A — rounds 1 and 5 run at 5:45 (replaces the standalone race-pace run; no Sat run, so no back-to-back run days). Mon easy ride only — no gym the day after a sim; bench + pulls stay on Wed."
+    }
+   ]
   }
  ]
 }
