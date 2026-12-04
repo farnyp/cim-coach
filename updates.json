@@ -3479,6 +3479,28 @@
      "body": "Fri 2×15 steady bike restored, Sat easy swim, Sun HYROX A — rounds 1 and 5 run at 5:45 (replaces the standalone race-pace run; no Sat run, so no back-to-back run days). Mon easy ride only — no gym the day after a sim; bench + pulls stay on Wed."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T09:15:00Z-sim-4-runs",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "title": "HYROX A — full sim, 4 run legs",
+     "details": "8 rounds. Odd rounds (1, 3, 5, 7): 1 km run — rounds 1 and 5 @ 5:45, rounds 3 and 7 easy (~6:30).\nEven rounds: ~4 min hard on the bike.\nfull race distances: Ski 1000 · Sled push 50 · Sled pull 50 · BBJ 80 · Row 1000 · Farmers 200 · Sandbag lunges 100 · Wall balls 100\nlog round splits — compare to 84:35 (21 Nov)\njudge the runs by pace and cadence, not HR"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-04-sim-4-runs",
+     "date": "2026-12-04",
+     "title": "Sunday sim carries 4 run legs instead of a Saturday run",
+     "body": "Keeps the week's running at ~13 km (Tue 4.2, Thu 4.2, Sun ~4–5) without a first back-to-back run pair. Two legs at 5:45, two easy."
+    }
+   ]
   }
  ]
 }
