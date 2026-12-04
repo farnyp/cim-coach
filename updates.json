@@ -3547,6 +3547,21 @@
      "body": "Better than run legs in the sim: one new variable at a time — 5:45 fresh on Sat, then 5:45 off stations at next Saturday's half sim. Bike-only sim is like-for-like with 84:35. No back-to-back run days since Sunday has no running."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T09:30:00Z-sat-swim",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "swim"
+     },
+     "title": "Swim — easy",
+     "details": "after the run, or later in the day\n30–40 min easy: count lengths, drills — catch-up, fingertip drag, 6-kick switch\nfirst swim since 26 Nov"
+    }
+   ]
   }
  ]
 }
