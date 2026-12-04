@@ -3369,6 +3369,34 @@
      "body": "Retracted the 'HR under ~160' criterion for 5:45 reps — it contradicts the standing rule that pace governs race-specific work. Criteria: 5:45 held to the last rep, cadence ≥170, next-morning foot ≤1."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T01:10:00Z-wed-thu",
+   "activities": [
+    {
+     "stravaId": "21206992577",
+     "date": "2026-12-02",
+     "kind": "gym",
+     "title": "HYROX B — stations + pull",
+     "movingTime": 2306,
+     "status": "done",
+     "coach": "Pulls done: pull-ups 3 × 6, face pulls 3 × 15–20, cable row to 155 × 8. Stations lighter than written: ski 1000 (5:00), row 1000 (5:00), BBJ 1 min, lunges 40 — no wall balls. Fine with HYROX A on Friday."
+    },
+    {
+     "stravaId": "21220309278",
+     "date": "2026-12-03",
+     "kind": "run",
+     "title": "Run/walk 5 × (5/1)",
+     "km": 4.23,
+     "movingTime": 1913,
+     "avgHr": 140,
+     "maxHr": 153,
+     "status": "done",
+     "coach": "Reps 5:08 / 5:01 / 5:00 / 5:06 / 5:44 (last ran long), pace 7:39 → 6:34/km, cadence 171–174. HR in reps 1–2 (to 177, and 165 while walking) is a wrist-sensor artifact — cold rain, no walk-in, then a 43 bpm drop in 12 s at 11 min. Real HR reps 3–5: 139–140. Avg/max here use the clean section."
+    }
+   ]
   }
  ]
 }
