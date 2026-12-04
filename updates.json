@@ -3397,6 +3397,25 @@
      "coach": "Reps 5:08 / 5:01 / 5:00 / 5:06 / 5:44 (last ran long), pace 7:39 → 6:34/km, cadence 171–174. HR in reps 1–2 (to 177, and 165 while walking) is a wrist-sensor artifact — cold rain, no walk-in, then a 43 bpm drop in 12 s at 11 min. Real HR reps 3–5: 139–140. Avg/max here use the clean section."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T01:15:00Z-thu-fix",
+   "activities": [
+    {
+     "stravaId": "21220309278",
+     "date": "2026-12-03",
+     "kind": "run",
+     "title": "Run/walk 5 × (5/1)",
+     "km": 4.23,
+     "movingTime": 1913,
+     "avgHr": 140,
+     "maxHr": 153,
+     "status": "done",
+     "coach": "Reps 5:08 / 5:01 / 5:00 / 5:06 / 5:44 (last ran long), pace 7:39 → 6:34/km, cadence 171–174. HR in reps 1–2 (to 177, and 165 while walking) is a wrist-sensor artifact — cold rain, then a 43 bpm drop in 12 s at 11 min. Real HR reps 3–5: 139–140."
+    }
+   ]
   }
  ]
 }
