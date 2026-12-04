@@ -3562,6 +3562,33 @@
      "details": "after the run, or later in the day\n30–40 min easy: count lengths, drills — catch-up, fingertip drag, 6-kick switch\nfirst swim since 26 Nov"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T09:35:00Z-swims",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "swim"
+     },
+     "date": "2026-12-04",
+     "title": "Swim — easy",
+     "details": "any time around the bike\n30–40 min easy: count lengths, drills — catch-up, fingertip drag, 6-kick switch"
+    },
+    {
+     "match": {
+      "date": "2026-12-06",
+      "kind": "swim"
+     },
+     "create": 1,
+     "date": "2026-12-06",
+     "kind": "swim",
+     "title": "Swim — recovery",
+     "details": "after the sim — 20–30 min very easy, loosen up\nno drills that strain; pull buoy fine"
+    }
+   ]
   }
  ]
 }
