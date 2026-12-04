@@ -3501,6 +3501,52 @@
      "body": "Keeps the week's running at ~13 km (Tue 4.2, Thu 4.2, Sun ~4–5) without a first back-to-back run pair. Two legs at 5:45, two easy."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-04T09:25:00Z-sat-run",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "title": "HYROX A — full sim, bike legs",
+     "details": "8 rounds, every run leg on the bike (~4 min hard each)\nfull race distances: Ski 1000 · Sled push 50 · Sled pull 50 · BBJ 80 · Row 1000 · Farmers 200 · Sandbag lunges 100 · Wall balls 100\nlog round splits — same format as 21 Nov, so 84:35 is a straight comparison"
+    },
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "run"
+     },
+     "create": 1,
+     "date": "2026-12-05",
+     "kind": "run",
+     "title": "Run/walk — 6 × (1 km / 2 min), last 2 @ 5:45",
+     "plannedKm": 6.0,
+     "zones": [
+      1,
+      2
+     ],
+     "details": "6 × (1 km run / 2 min walk)\nreps 1–4 easy (6:30–7:00/km, HR ≤165) · reps 5–6 @ 5:45 — first race-pace reps, fresh\njudge the 5:45 reps by pace and cadence, not HR\nflat"
+    },
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "swim"
+     },
+     "title": "Swim — easy (optional)",
+     "details": "20–30 min easy, drills — only if you feel like it"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-04-sat-run",
+     "date": "2026-12-04",
+     "title": "Francis's call: Saturday run, Sunday sim on the bike",
+     "body": "Better than run legs in the sim: one new variable at a time — 5:45 fresh on Sat, then 5:45 off stations at next Saturday's half sim. Bike-only sim is like-for-like with 84:35. No back-to-back run days since Sunday has no running."
+    }
+   ]
   }
  ]
 }
