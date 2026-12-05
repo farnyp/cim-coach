@@ -3770,6 +3770,19 @@
      "details": "tonight\nSki 1000 · Row 1000 · Sled pull 50 · Farmers 200 (if comfortable) — 2 rounds, 2 min easy between\nWall balls 50 — sets of 10–15, heels stay down, no toe pop at the top; stop if the outside of the foot talks\npull-ups 3 × 6 · face pulls 2 × 15 if time\n10 min steady bike to finish\nno BBJ, lunges or sled push this week"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T23:20:00Z-stations-final",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "details": "tonight — 2 rounds:\nSki 1000 → Row 1000 → Sled pull 50 → Farmers 200 → Wall balls 50 (sets of 10–15, heels down)\n5 min bike between rounds (steady, HR ~150)\nstop wall balls if the outside of the foot talks\nlog round times\nno BBJ, lunges or sled push this week"
+    }
+   ]
   }
  ]
 }
