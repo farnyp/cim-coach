@@ -3655,6 +3655,19 @@
      "body": "Sat was 6 × 1 km (+58% running vs Thu's ~3.8 km) plus first 5:45 reps; Tue was 8 × 1 km. Both too big a jump — two variables at once. Now Sat 4 × 1 km (last 2 @ 5:45), Tue 5 × 1 km (3 @ 5:45), Sat 12 half sim 4 × 1 km off stations. Race-day 8 km is the first time at full volume."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T06:40:00Z-priority",
+   "decisions": [
+    {
+     "id": "dec-2026-12-04-ironman-first",
+     "date": "2026-12-04",
+     "title": "IRONMAN California is the filter for every decision",
+     "body": "Francis: 'The ultimate goal is Ironman so nothing can impede that.' HYROX (20 Dec) is a B race. Rules: run progression changes one variable at a time; any morning foot reading of 2+ holds or steps back the run, even if it costs HYROX pace; no race-pace running on a sore foot — on race day the run pace drops to whatever the foot allows. Same filter applies to First Half and BMO."
+    }
+   ]
   }
  ]
 }
