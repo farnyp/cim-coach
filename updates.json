@@ -3589,6 +3589,40 @@
      "details": "after the sim — 20–30 min very easy, loosen up\nno drills that strain; pull buoy fine"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T06:20:00Z-fri",
+   "activities": [
+    {
+     "stravaId": "21230060218",
+     "date": "2026-12-04",
+     "kind": "swim",
+     "title": "Swim — easy 1000",
+     "movingTime": 1305,
+     "status": "done",
+     "coach": "1000 m easy in the apartment pool — first swim since 26 Nov. Pace not comparable (unknown pool length)."
+    },
+    {
+     "stravaId": "21233121517",
+     "date": "2026-12-04",
+     "kind": "bike",
+     "title": "Zwift — 2 × 15 @ 150 W",
+     "movingTime": 3058,
+     "maxHr": 159,
+     "status": "done",
+     "coach": "2 × 15 @ 150 W, 86–92 rpm. HR settled 150–156 in #1 (~153), 152–159 in #2 (~155) — ~2 bpm drift, right in the 150–160 target. New reference: 150 W ≈ HR 153 (140 W ≈ 145 last week).",
+     "bike": {
+      "label": "2 × 15 steady",
+      "ftp": 195,
+      "work": {
+       "avgW": 150,
+       "avgHr": 154
+      }
+     }
+    }
+   ]
   }
  ]
 }
