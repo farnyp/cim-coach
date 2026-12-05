@@ -3623,6 +3623,38 @@
      }
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T06:30:00Z-volume-fix",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "run"
+     },
+     "title": "Run/walk — 4 × (1 km / 2 min), last 2 @ 5:45",
+     "plannedKm": 4.0,
+     "details": "4 × (1 km run / 2 min walk)\nreps 1–2 easy (6:30–7:00/km) · reps 3–4 @ 5:45 — first race-pace reps\nsame running volume as Thursday; pace is the only new thing\njudge the 5:45 reps by pace and cadence, not HR\nflat"
+    },
+    {
+     "match": {
+      "pid": "15-1-13"
+     },
+     "title": "HYROX runs — 5 × (1 km / 2 min), 3 @ 5:45",
+     "plannedKm": 5.0,
+     "details": "5 × (1 km run / 2 min walk)\nreps 1, 3 easy · reps 2, 4, 5 @ 5:45 (pace governs, not HR)\nmorning foot ≤1 after Saturday, else repeat Saturday's session\nflat"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-04-volume-fix",
+     "date": "2026-12-04",
+     "title": "Race-pace reps: hold volume, add pace",
+     "body": "Sat was 6 × 1 km (+58% running vs Thu's ~3.8 km) plus first 5:45 reps; Tue was 8 × 1 km. Both too big a jump — two variables at once. Now Sat 4 × 1 km (last 2 @ 5:45), Tue 5 × 1 km (3 @ 5:45), Sat 12 half sim 4 × 1 km off stations. Race-day 8 km is the first time at full volume."
+    }
+   ]
   }
  ]
 }
