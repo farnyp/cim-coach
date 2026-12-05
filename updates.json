@@ -3743,6 +3743,20 @@
      "body": "Francis's call after holding Saturday's run. Run repeats Thu's 5×(5/1) at easy pace (no 5:45 while mornings linger), gated on Sunday morning. Stations limited to ski/row/sled pull/farmers. Next full test is the half sim Sat 12 Dec."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T23:10:00Z-stations-tonight",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "date": "2026-12-05",
+     "details": "tonight\nSki 1000 · Row 1000 · Sled pull 50 · Farmers 200 (if comfortable) — 2 rounds, 2 min easy between\npull-ups 3 × 6 · face pulls 2 × 15 if time\n10 min steady bike to finish\nno BBJ, lunges, sled push or wall balls this week"
+    }
+   ]
   }
  ]
 }
