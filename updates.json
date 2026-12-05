@@ -3668,6 +3668,43 @@
      "body": "Francis: 'The ultimate goal is Ironman so nothing can impede that.' HYROX (20 Dec) is a B race. Rules: run progression changes one variable at a time; any morning foot reading of 2+ holds or steps back the run, even if it costs HYROX pace; no race-pace running on a sore foot — on race day the run pace drops to whatever the foot allows. Same filter applies to First Half and BMO."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-05T17:30:00Z-foot-hold",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-05",
+      "kind": "run"
+     },
+     "status": "skipped",
+     "details": "skipped — foot pain lingering longer than usual on waking (not worse). Run held."
+    },
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "details": "GATE: Sunday morning first steps settle within a few min → go. Lingering again → swap to bike + ski + row + upper stations only (no BBJ, lunges, sled push, wall balls).\n8 rounds, every run leg on the bike (~4 min hard each)\nfull race distances: Ski 1000 · Sled push 50 · Sled pull 50 · BBJ 80 · Row 1000 · Farmers 200 · Sandbag lunges 100 · Wall balls 100\nlog round splits — compare to 84:35"
+    },
+    {
+     "match": {
+      "pid": "15-1-13"
+     },
+     "title": "Run/walk — 4 × (1 km / 2 min), last 2 @ 5:45",
+     "plannedKm": 4.0,
+     "details": "Saturday's session, moved — only if mornings are back to normal (≤1, settles fast)\n4 × (1 km run / 2 min walk) · reps 1–2 easy · reps 3–4 @ 5:45\notherwise repeat 5 × (5/1) easy\nflat"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-05-foot-hold",
+     "date": "2026-12-05",
+     "title": "Run held: first-step pain lingering longer",
+     "body": "Francis, Sat AM: not worse, but pain lingers longer than usual. After Thu run 5×(5/1) and Fri bike. Sat run skipped (his call). Race-pace introduction moves to Tue only if mornings normalise; Sun sim gated on Sunday morning, with a foot-light fallback."
+    }
+   ]
   }
  ]
 }
