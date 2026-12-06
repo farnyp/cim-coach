@@ -3809,6 +3809,20 @@
      "details": "tonight — 3 rounds:\nSki 500 → Row 500 → Sled pull 30 → Farmers 100 → Wall balls 35 (heels down)\n5 min bike between rounds (steady, HR ~150)\nstop wall balls if the outside of the foot talks\nlog round times\nno BBJ, lunges or sled push this week"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-06T20:05:00Z-sat-rest",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "14-6-23"
+     },
+     "status": "skipped",
+     "details": "skipped — took Saturday as a full rest day (foot)."
+    }
+   ]
   }
  ]
 }
