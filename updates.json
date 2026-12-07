@@ -3860,6 +3860,23 @@
      "body": "Sat AM: first-step pain lingered longer. Sun run: 1–2/10 during, from rep 2, run at 6:00–6:28 (faster than prescribed). Trend over 3 days points the wrong way. Tue run gated on two clean mornings, at true easy pace; no race pace this week. If Tuesday morning is still lingering, physio before the half sim and before HYROX."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-07T20:20:00Z-mon-ride",
+   "activities": [
+    {
+     "stravaId": "21264944348",
+     "date": "2026-12-07",
+     "kind": "bike",
+     "title": "Zwift — easy hour @ 105 W",
+     "movingTime": 4160,
+     "maxHr": 152,
+     "status": "done",
+     "coach": "60 min at 105 W, 82–89 rpm, then ~9 min free-riding to finish. HR ~131 → ~137 across the hour: ~5 bpm drift vs ~13 last Monday at the same power — the 30 Nov drift was the short sleep. Foot fine this morning."
+    }
+   ]
   }
  ]
 }
