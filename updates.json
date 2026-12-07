@@ -3877,6 +3877,19 @@
      "coach": "60 min at 105 W, 82–89 rpm, then ~9 min free-riding to finish. HR ~131 → ~137 across the hour: ~5 bpm drift vs ~13 last Monday at the same power — the 30 Nov drift was the short sleep. Foot fine this morning."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-07T21:30:00Z-post-hyrox-plan",
+   "decisions": [
+    {
+     "id": "dec-2026-12-07-post-hyrox-plan",
+     "date": "2026-12-07",
+     "title": "Post-HYROX plan to First Half (weeks 17–24, PLANVER 23)",
+     "body": "Replaced the stale CIM-era weeks 17–18 (44/50 km, 20 km long run, threshold track, VO2 bike). Running returns by steps: run/walk 5×(5/1) → 4×(8/1) → 3×(12/1) → 2×(18/1) → continuous 30–40 min (wk19) → long run 8/11/14 km. Every run gated on the morning foot. First Half (7 Feb) is a fitness check, gated on the 24 Jan 11 km long run. FTP test Wed 23 Dec; bench test Mon 28 Dec; 25 m pool test 7 Jan. Weekly shape: Mon Gym B + swim · Tue run · Wed hard bike + Gym A · Thu swim + rehab · Fri run · Sat long ride · Sun long run. Plan stops 14 Feb (Vietnam trip); BMO block planned after imaging and the trip."
+    }
+   ]
   }
  ]
 }

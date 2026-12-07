@@ -456,7 +456,7 @@ window.storage = {
 
 <div class="sheet" id="sheet-s" role="dialog" aria-modal="true" aria-label="Sync">
   <div class="sheet-h"><h3>Sync</h3><button class="btn ghost" data-close>Close</button></div>
-  <div class="hint">build 2026-11-16 gym-ironman · Refresh pulls Claude's updates from updates.json in the app's own repo — nothing to set up. The gist ID below is only for the cloud backup and as a fallback route.</div>
+  <div class="hint">build 2026-12-07 post-hyrox · Refresh pulls Claude's updates from updates.json in the app's own repo — nothing to set up. The gist ID below is only for the cloud backup and as a fallback route.</div>
   <div class="fld"><label>Gist ID</label>
     <input id="s-url" placeholder="paste gist ID" autocomplete="off" spellcheck="false"></div>
   <div class="fld"><label>Cloud backup token (gist scope only)</label>
@@ -771,36 +771,116 @@ const PLAN=[
  {"d": 3, "kind": "bike", "title": "Easy ride + openers — 45 min", "km": 0, "details": "Z2 with 3 × 2 min @ 100% FTP, 3 min easy between"},
  {"d": 5, "kind": "run", "title": "Shakeout — 3 km", "km": 3, "z": [1, 2], "details": "easy + 4 × 20 s strides\nlay out kit, plan fuelling: breakfast 3 h before, gel at ~halfway"},
  {"d": 6, "kind": "race", "title": "HYROX", "km": 8, "z": [], "details": "race day — 8 × 1 km runs + 8 stations\nfirst two km like an easy run; the race is won on the back half\nstep-back burpees, heels-down wall balls, short broad jumps\nnext-morning foot reading as always"}]},
-{week:17,start:'2026-12-21',targetKm:44,phase:'Post-HYROX',focus:'44 km after HYROX. Long run 18.',items:[
- {d:1,kind:'run',title:'Easy run — 10 km',km:10,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nnext morning must read 0 — otherwise next week repeats this week\npost-HYROX — no track this week'},
- {d:4,kind:'run',title:'Easy run — 11 km',km:11,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nnext morning must read 0 — otherwise next week repeats this week'},
- {d:5,kind:'run',title:'Easy run — 18 km',km:18,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nfuel practice from 60 min\nnext morning must read 0 — otherwise next week repeats this week'},
+{week:17,start:'2026-12-21',targetKm:9,phase:"Post-HYROX",focus:"Recover. FTP test Wednesday.",items:[
+ {d:1,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:4,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:5,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
  {d:6,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
  {d:1,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
  {d:3,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
- {d:0,kind:'swim',title:'Swim — technique',km:0,z:[],details:'1.5–2 km\ndrills: catch-up, fingertip drag, 6-kick switch\nall easy — form over speed'},
- {d:4,kind:'swim',title:'Swim — aerobic',km:0,z:[],details:'2–2.5 km\nmain set e.g. 10 × 100 on 15–20 s rest\neven reps — the tenth looks like the first'},
- {d:3,kind:'bike',title:'Bike — sweet spot 3 × 10',km:0,z:[],details:'post-race: 3 × 10 min @ 88–90% FTP\n10–15 min warm-up, 10 min cool-down'},
- {d:6,kind:'bike',title:'Endurance ride — 105 min',km:0,z:[],details:'Z2 by feel, conversational\nflat route or trainer — no hard climbing\nfuel from the hour mark — rehearse race fuelling'},
- {d:0,kind:'run',title:'Easy run — 5 km',km:5,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nnext morning must read 0 — otherwise next week repeats this week\neasy jog the day after HYROX — skip it if the legs say no'},
- {"d": 0, "kind": "gym", "title": "Gym B — Upper + durability (light)", "km": 0, "details": "post-HYROX week: 2 sets per lift, no bench test yet\nB — UPPER + DURABILITY (pull ≥ push)\nbench OR DB incline press 3 × 5–8 — alternate weeks, 1–2 reps in reserve\nweighted pull-up 3 × 5–6\nlandmine or half-kneeling 1-arm press 2 × 8/side\nchest-supported row 3 × 10\nface pull or Y-raise 3 × 15 · cable external rotation 2 × 12/side\nPallof press 2 × 10/side · dead bug 3 × 8 · back extension 2 × 10\npogo hops 3 × 20 → single-leg hops — only once running is back to continuous"},
- {"d": 2, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": "REHAB (15 min, after an easy session)\nfoot: toe spreads/lifts 2 × 10, towel scrunch 2 × 30 s, eversion iso 3 × 30 s\nJefferson curl 2 × 10 @ 20–30 lb\nT-spine open books 8/side · half-kneeling hip flexor 45 s/side · seated calf stretch 2 × 30 s"},
- {"d": 3, "kind": "gym", "title": "Gym A — Lower + pull (light)", "km": 0, "details": "post-HYROX week: 2 working sets, moderate loads\nA — LOWER + PULL (heavy, low volume: 1–2 reps in reserve, no grinding)\ntrap bar deadlift or belt squat 3 × 4–6\nBulgarian split squat 3 × 6–8/leg — only once the foot is cleared for single-leg work\nsingle-leg RDL 2 × 8/leg\nheavy seated calf raise 3 × 8–12 · single-leg standing calf raise 3 × 12\ntib raise 2 × 15 · foot eversion iso 3 × 30 s\nCopenhagen plank 2 × 20–30 s/side\nweighted pull-up 3 × 6 or chest-supported row 3 × 8\ngoes on a hard run/ride day — never the day before one"}]},
-{week:18,start:'2026-12-28',targetKm:50,phase:'50 km — end of year',focus:'50 km. Long run 20 km on 2 Jan.',items:[
- {d:0,kind:'run',title:'Easy run — 8 km',km:8,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nnext morning must read 0 — otherwise next week repeats this week'},
- {d:1,kind:'run',title:'Track — 5 × 1 km threshold',km:11,z:[4],details:'2 km warm-up\n5 × 1 km @ 4:35–4:45, 60–75 s jog\ncool-down to 11 km\nthreshold, not intervals — a first rep faster than the band is the wrong session',reps:'5x1000'},
- {d:4,kind:'run',title:'Easy run — 11 km',km:11,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nnext morning must read 0 — otherwise next week repeats this week'},
- {d:5,kind:'run',title:'Easy run — 20 km',km:20,z:[2],details:'continuous easy run\n6:15–6:45, HR 150–165, flat and paved\nfuel practice from 60 min\nnext morning must read 0 — otherwise next week repeats this week\nlongest run of the year'},
+ {d:0,kind:"swim",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:4,kind:"swim",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:3,kind:"bike",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:6,kind:"bike",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:0,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:0,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:2,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:3,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {"d": 0, "kind": "swim", "title": "Swim — recovery", "km": 0, "details": "30 min very easy, pull buoy fine"},
+ {"d": 0, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 1, "kind": "run", "title": "Run/walk — 5 × (5 / 1)", "km": 4.2, "z": [1, 2], "details": "5 × (5 min run / 1 min walk)\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "FTP test", "km": 0, "details": "Zwift ramp test (or 20-min test if you prefer)\nset the new FTP in Zwift and tell Claude\nwhole week after uses it"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull (light)", "km": 0, "details": "2 working sets, moderate loads — after the FTP test\n"+GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — easy", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 5, "kind": "run", "title": "Run/walk — 4 × (8 / 1)", "km": 5.0, "z": [1, 2], "details": "4 × (8 min run / 1 min walk)\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 6, "kind": "bike", "title": "Long ride — 90 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"}]},
+{week:18,start:'2026-12-28',targetKm:16,phase:"Base · bench test",focus:"Bench 225 Monday. Run/walk to 18-min blocks.",items:[
+ {d:0,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:1,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:4,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:5,kind:"run",title:"removed",km:0,z:[],details:"",drop:1},
  {d:6,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
  {d:1,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
  {d:3,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
- {d:0,kind:'swim',title:'Swim — technique',km:0,z:[],details:'1.5–2 km\ndrills: catch-up, fingertip drag, 6-kick switch\nall easy — form over speed'},
- {d:4,kind:'swim',title:'Swim — aerobic',km:0,z:[],details:'2–2.5 km\nmain set e.g. 10 × 100 on 15–20 s rest\neven reps — the tenth looks like the first'},
- {d:3,kind:'bike',title:'Bike — VO2 5 × 4',km:0,z:[],details:'5 × 4 min @ 110–115% FTP, 4 min easy between\n10–15 min warm-up, 10 min cool-down'},
- {d:6,kind:'bike',title:'Endurance ride — 135 min',km:0,z:[],details:'Z2 by feel, conversational\nflat route or trainer — no hard climbing\nfuel from the hour mark — rehearse race fuelling'},
- {"d": 0, "kind": "gym", "title": "Gym B — Upper + bench test", "km": 0, "details": "BENCH TEST: bar × 10, 135 × 5, 185 × 3, 205 × 1, then 225 × 3\nB — UPPER + DURABILITY (pull ≥ push)\nbench OR DB incline press 3 × 5–8 — alternate weeks, 1–2 reps in reserve\nweighted pull-up 3 × 5–6\nlandmine or half-kneeling 1-arm press 2 × 8/side\nchest-supported row 3 × 10\nface pull or Y-raise 3 × 15 · cable external rotation 2 × 12/side\nPallof press 2 × 10/side · dead bug 3 × 8 · back extension 2 × 10\npogo hops 3 × 20 → single-leg hops — only once running is back to continuous"},
- {"d": 2, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": "REHAB (15 min, after an easy session)\nfoot: toe spreads/lifts 2 × 10, towel scrunch 2 × 30 s, eversion iso 3 × 30 s\nJefferson curl 2 × 10 @ 20–30 lb\nT-spine open books 8/side · half-kneeling hip flexor 45 s/side · seated calf stretch 2 × 30 s"},
- {"d": 3, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": "A — LOWER + PULL (heavy, low volume: 1–2 reps in reserve, no grinding)\ntrap bar deadlift or belt squat 3 × 4–6\nBulgarian split squat 3 × 6–8/leg — only once the foot is cleared for single-leg work\nsingle-leg RDL 2 × 8/leg\nheavy seated calf raise 3 × 8–12 · single-leg standing calf raise 3 × 12\ntib raise 2 × 15 · foot eversion iso 3 × 30 s\nCopenhagen plank 2 × 20–30 s/side\nweighted pull-up 3 × 6 or chest-supported row 3 × 8\ngoes on a hard run/ride day — never the day before one"}]}
+ {d:0,kind:"swim",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:4,kind:"swim",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:3,kind:"bike",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:6,kind:"bike",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:0,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:2,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {d:3,kind:"gym",title:"removed",km:0,z:[],details:"",drop:1},
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper + bench test", "km": 0, "details": "BENCH TEST: bar × 10, 135 × 5, 185 × 3, 205 × 1, then 225 × 3\n"+GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Run/walk — 3 × (12 / 1)", "km": 5.5, "z": [1, 2], "details": "3 × (12 min run / 1 min walk)\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — sweet spot 3 × 12", "km": 0, "details": "3 × 12 min @ 88–92% FTP, 4 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — aerobic", "km": 0, "details": "40–45 min aerobic\nmain set: 8–10 × 3 min steady, 20 s rest\neven effort — the last like the first"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "run", "title": "Run/walk — 4 × (8 / 1)", "km": 5.0, "z": [1, 2], "details": "4 × (8 min run / 1 min walk)\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Long ride — 105 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"},
+ {"d": 6, "kind": "run", "title": "Run/walk — 2 × (18 / 1)", "km": 5.8, "z": [1, 2], "details": "2 × (18 min run / 1 min walk)\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"}]},
+{week:19,start:'2027-01-04',targetKm:15,phase:"Continuous running",focus:"First continuous runs. Pool test Thursday.",items:[
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper", "km": 0, "details": GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Easy run — 30 min", "km": 4.5, "z": [1, 2], "details": "30 min continuous\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — sweet spot 3 × 15", "km": 0, "details": "3 × 15 min @ 88–92% FTP, 5 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim test — 25 m pool", "km": 0, "details": "25 m pool: 400 + 200 timed, 3 min rest between\nwarm-up 300 easy · cool-down 200\ncompare to 10 × 100 @ ~1:58 (18 Nov)"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "run", "title": "Easy run — 30 min", "km": 4.5, "z": [1, 2], "details": "30 min continuous\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Long ride — 120 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"},
+ {"d": 6, "kind": "run", "title": "Easy run — 40 min", "km": 6.0, "z": [1, 2], "details": "40 min continuous — longest since September\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"}]},
+{week:20,start:'2027-01-11',targetKm:20,phase:"Base",focus:"Three easy runs. Long run 8 km.",items:[
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper", "km": 0, "details": GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Easy run — 6 km + strides", "km": 6, "z": [1, 2], "details": "6 km easy + 4 × 20 s relaxed strides\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — 2 × 20 @ 90%", "km": 0, "details": "2 × 20 min @ 88–92% FTP, 5 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — aerobic", "km": 0, "details": "40–45 min aerobic\nmain set: 8–10 × 3 min steady, 20 s rest\neven effort — the last like the first"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "run", "title": "Easy run — 6 km", "km": 6, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Long ride — 135 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"},
+ {"d": 6, "kind": "run", "title": "Long run — 8 km", "km": 8, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"}]},
+{week:21,start:'2027-01-18',targetKm:24,phase:"Base · First Half gate",focus:"Long run 11 km decides First Half.",items:[
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper", "km": 0, "details": GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Steady — 3 × 1 km @ 5:30", "km": 7, "z": [2, 3], "details": "2 km easy\n3 × 1 km @ 5:30, 90 s jog\neasy to 7 km\nfirst quality since September — controlled, not hard\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — threshold 4 × 10", "km": 0, "details": "4 × 10 min @ 95–100% FTP, 4 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — aerobic", "km": 0, "details": "40–45 min aerobic\nmain set: 8–10 × 3 min steady, 20 s rest\neven effort — the last like the first"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "run", "title": "Easy run — 6 km", "km": 6, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Long ride — 150 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"},
+ {"d": 6, "kind": "run", "title": "Long run — 11 km", "km": 11, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nFIRST HALF GATE: pain-free here and next morning → race it; otherwise run it as a long run with walk breaks, or skip\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"}]},
+{week:22,start:'2027-01-25',targetKm:28,phase:"Sharpen",focus:"Long run 14 km. Race pace set Tuesday.",items:[
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper", "km": 0, "details": GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Steady — 2 × 2 km @ 5:20–5:30", "km": 8, "z": [2, 3], "details": "2 km easy\n2 × 2 km @ 5:20–5:30, 2 min jog\neasy to 8 km\nhow these feel sets First Half pace\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — threshold 2 × 20", "km": 0, "details": "2 × 20 min @ 95% FTP, 5 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull", "km": 0, "details": GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — aerobic", "km": 0, "details": "40–45 min aerobic\nmain set: 8–10 × 3 min steady, 20 s rest\neven effort — the last like the first"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "run", "title": "Easy run — 6 km", "km": 6, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Long ride — 120 min", "km": 0, "details": "Z2, HR 130–145, 85–95 rpm\nfuel from 45 min — rehearse race fuelling"},
+ {"d": 6, "kind": "run", "title": "Long run — 14 km", "km": 14, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nfuel practice: one gel at 45 min\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"}]},
+{week:23,start:'2027-02-01',targetKm:31,phase:"First Half week",focus:"First Half Sunday. A fitness check, not an A race.",items:[
+ {"d": 0, "kind": "gym", "title": "Gym B — Upper (light)", "km": 0, "details": "2 sets per lift, nothing heavy\n"+GYM_UB},
+ {"d": 0, "kind": "swim", "title": "Swim — technique", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 1, "kind": "run", "title": "Race-pace check — 3 × 1 km", "km": 6, "z": [2, 3], "details": "2 km easy\n3 × 1 km @ planned race pace, 2 min jog\neasy to 6 km\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 2, "kind": "bike", "title": "Bike — 3 × 8 @ 90%", "km": 0, "details": "3 × 8 min @ 90% FTP, 3 min easy\n15 min warm-up, 10 min cool-down\nleg gym same day, after the ride"},
+ {"d": 2, "kind": "gym", "title": "Gym A — Lower + pull (light)", "km": 0, "details": "2 working sets, moderate — race Sunday\n"+GYM_LA},
+ {"d": 3, "kind": "swim", "title": "Swim — easy", "km": 0, "details": "30 min easy"},
+ {"d": 4, "kind": "run", "title": "Shakeout — 4 km + strides", "km": 4, "z": [1, 2], "details": "4 km easy + 4 × 20 s strides\neasy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 5, "kind": "bike", "title": "Easy spin — 45 min", "km": 0, "details": "Z1–Z2, legs loose"},
+ {"d": 6, "kind": "race", "title": "First Half — 21.1 km", "km": 21.1, "z": [3], "details": "fitness check, not an A race\npace from Tuesday's 1 km reps · negative split\nfoot hurts → drop to easy pace or stop. IRONMAN first."}]},
+{week:24,start:'2027-02-08',targetKm:5,phase:"Recovery · travel",focus:"Recover. Vietnam from Sunday.",items:[
+ {"d": 0, "kind": "swim", "title": "Swim — recovery", "km": 0, "details": "30 min very easy"},
+ {"d": 1, "kind": "gym", "title": "Gym B — Upper (light)", "km": 0, "details": GYM_UB},
+ {"d": 2, "kind": "bike", "title": "Easy ride — 60 min", "km": 0, "details": "Z2, conversational"},
+ {"d": 3, "kind": "run", "title": "Easy run — 5 km", "km": 5, "z": [1, 2], "details": "easy 6:30–7:00/km, conversational · flat\nGATE: morning foot ≤1 and settling fast — otherwise repeat the last step"},
+ {"d": 3, "kind": "gym", "title": "Rehab — 15 min", "km": 0, "details": GYM_RH},
+ {"d": 4, "kind": "swim", "title": "Swim — easy", "km": 0, "details": "35–40 min easy, count lengths\ndrills: catch-up, fingertip drag, 6-kick switch"},
+ {"d": 5, "kind": "bike", "title": "Easy ride — 75 min", "km": 0, "details": "Z2, conversational"}]}
 ];
 
 const DEFAULT_ZONES={
@@ -880,7 +960,7 @@ function repTarget(reps,z){
   return n+' × '+(dist>=1000?(dist/1000)+' km':dist+' m')+' in '+s2hms(lo)+'–'+s2hms(hi);
 }
 
-const BUILD='2026-11-16 gym-ironman';
+const BUILD='2026-12-07 post-hyrox';
 /* Self-update: the page itself can be cached by iOS standalone webapps with no
    address bar to force a reload. version.json is fetched no-store on every boot;
    if the deployed build differs from this file, reload once with a cache-busting
@@ -898,7 +978,7 @@ const BUILD='2026-11-16 gym-ironman';
       }).catch(function(){});
   }catch(e){}
 })();
-const PLANVER=22;   /* bump whenever prescriptions change */
+const PLANVER=23;   /* bump whenever prescriptions change */
 function buildDefaultWorkouts(){
   var out=[];
   PLAN.forEach(function(w){ w.items.forEach(function(it,ix){
