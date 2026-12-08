@@ -3938,6 +3938,27 @@
      "body": "Sun 6 Dec 5×(5/1) at 6:00–6:28: 1–2/10 during. Tue 8 Dec same session at 6:37–6:47: nothing. Two points only, but consistent with faster running loading the lateral forefoot more. Sat half-sim run legs moved to 6:15 and gated; HYROX race pace decided after Saturday. Lunges out of Wed HYROX B."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-08T23:00:00Z-sim-545",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "15-5-18"
+     },
+     "details": "GATE: Thu run pain-free + Sat morning ≤1 → run legs; otherwise all legs on the bike.\nwarm-up 1 km easy\n1 km @ 5:45 → Ski 1000\n1 km @ 5:45 → Sled push 50 m\n1 km @ 5:45 → Sled pull 50 m\n1 km @ 5:45 → BBJ 80 m\n5:45 = partner's race pace — this is the dress rehearsal\nfoot > 2 during a run → finish that leg easy and do the rest on the bike\nlog splits + foot reading after each run"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-08-partner-pace",
+     "date": "2026-12-08",
+     "title": "Race pace 5:45 is set by the partner (doubles run together)",
+     "body": "Francis doesn't control run pace in doubles. Saturday's half sim reverts to 5:45 as the dress rehearsal, gated and with a stop rule. Agreed bail-out to discuss with partner before race day: foot > 2 → both drop to ~6:15."
+    }
+   ]
   }
  ]
 }
