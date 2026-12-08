@@ -3890,6 +3890,54 @@
      "body": "Replaced the stale CIM-era weeks 17–18 (44/50 km, 20 km long run, threshold track, VO2 bike). Running returns by steps: run/walk 5×(5/1) → 4×(8/1) → 3×(12/1) → 2×(18/1) → continuous 30–40 min (wk19) → long run 8/11/14 km. Every run gated on the morning foot. First Half (7 Feb) is a fitness check, gated on the 24 Jan 11 km long run. FTP test Wed 23 Dec; bench test Mon 28 Dec; 25 m pool test 7 Jan. Weekly shape: Mon Gym B + swim · Tue run · Wed hard bike + Gym A · Thu swim + rehab · Fri run · Sat long ride · Sun long run. Plan stops 14 Feb (Vietnam trip); BMO block planned after imaging and the trip."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-08T22:50:00Z-tue-run",
+   "activities": [
+    {
+     "stravaId": "21278597188",
+     "date": "2026-12-08",
+     "kind": "run",
+     "title": "Run/walk 5 × (5/1)",
+     "km": 4.25,
+     "movingTime": 1819,
+     "avgHr": 142,
+     "maxHr": 157,
+     "status": "done",
+     "coach": "Reps 6:47 / 6:46 / 6:38 / 6:41 / 6:37/km — on prescription. HR 137 → 147, cadence 172–176. NO foot pain during. Contrast with Sunday: same session at 6:00–6:28 brought 1–2/10 from rep 2. One data point each, but pace looks like the lever."
+    }
+   ],
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "15-2-14"
+     },
+     "details": "Row 1000 race pace · Farmers 200 m · Wall balls 100 (heels down) — one continuous block, log time\n10 min steady bike\n\nPULL\nweighted pull-ups 3 × 6 · cable row 3 × 10 · face pulls 2 × 15\nbench 3 × 5 @ 205\n\nLOWER light: leg ext 2 × 10 + iso · seated calf 3 × 12\nno lunges this week (forefoot)"
+    },
+    {
+     "match": {
+      "pid": "15-3-15"
+     },
+     "title": "Run/walk — 5 × (6 min / 1 min)",
+     "details": "5 × (6 min run / 1 min walk)\n6:40–7:00/km — Tuesday's pace, not Sunday's\nGATE: morning foot ≤1 and settling fast\nflat"
+    },
+    {
+     "match": {
+      "pid": "15-5-18"
+     },
+     "details": "GATE: Thu run pain-free + Sat morning ≤1 → run legs; otherwise all legs on the bike.\nwarm-up 1 km easy\n1 km @ 6:15 → Ski 1000\n1 km @ 6:15 → Sled push 50 m\n1 km @ 6:15 → Sled pull 50 m\n1 km @ 6:15 → BBJ 80 m\n6:15, not 5:45 — the foot complained the one time you ran 6:00\nstop running if pain > 2; finish the stations on the bike\nlog splits"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-08-pace-lever",
+     "date": "2026-12-08",
+     "title": "Pace looks like the foot's lever — half sim runs at 6:15, not 5:45",
+     "body": "Sun 6 Dec 5×(5/1) at 6:00–6:28: 1–2/10 during. Tue 8 Dec same session at 6:37–6:47: nothing. Two points only, but consistent with faster running loading the lateral forefoot more. Sat half-sim run legs moved to 6:15 and gated; HYROX race pace decided after Saturday. Lunges out of Wed HYROX B."
+    }
+   ]
   }
  ]
 }
