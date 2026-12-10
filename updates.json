@@ -3959,6 +3959,51 @@
      "body": "Francis doesn't control run pace in doubles. Saturday's half sim reverts to 5:45 as the dress rehearsal, gated and with a stop rule. Agreed bail-out to discuss with partner before race day: foot > 2 → both drop to ~6:15."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-11T01:10:00Z-tue-thu",
+   "activities": [
+    {
+     "stravaId": "21281474133",
+     "date": "2026-12-08",
+     "kind": "gym",
+     "title": "Upper + rehab",
+     "movingTime": 3866,
+     "status": "done",
+     "coach": "Pull-ups 3 × 6 + weighted to 45 × 5. Bench light to 185 × 1. Jefferson curls 3 × 10 @ 30, balance 3 × 45 s, standing calf raise 2 × 15."
+    },
+    {
+     "stravaId": "21293276360",
+     "date": "2026-12-09",
+     "kind": "gym",
+     "title": "HYROX B — stations",
+     "movingTime": 1804,
+     "status": "done",
+     "coach": "30 min, avg HR 142, peak 180. No station log on Strava."
+    },
+    {
+     "stravaId": "21303061513",
+     "date": "2026-12-10",
+     "kind": "run",
+     "title": "Run/walk 5 × (6/1)",
+     "km": 4.95,
+     "movingTime": 2120,
+     "avgHr": 141,
+     "maxHr": 153,
+     "status": "done",
+     "coach": "Reps 6:46 / 6:41 / 6:43 / 6:42 / 6:42/km — dead on. HR 139–144, cadence 170–173. Lateral foot quiet. After: right calf tight; left inner ankle (below the ankle bone) 'not pain, a premonition'. Two clean runs in a row at 6:40s."
+    }
+   ],
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "15-5-18"
+     },
+     "details": "GATE (all three): Sat morning lateral foot ≤1 · inner-ankle check clean (10 single-leg heel raises on the left, no pain) · Friday walking normal. Any fail → all legs on the bike.\nwarm-up 1 km easy\n1 km @ 5:45 → Ski 1000\n1 km @ 5:45 → Sled push 50 m\n1 km @ 5:45 → Sled pull 50 m\n1 km @ 5:45 → BBJ 80 m\n5:45 = partner's race pace — dress rehearsal\nfoot or ankle > 2 during a run → finish that leg easy, rest on the bike\nlog splits + a foot/ankle reading after each run"
+    }
+   ]
   }
  ]
 }
