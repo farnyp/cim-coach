@@ -4017,6 +4017,19 @@
      "body": "Francis's podiatrist assessment, 11 Dec: likely tenosynovitis — fluid/irritation in the sheath around a tendon. Tendon not yet confirmed in our notes (peroneal on the outside fits the 2-month lateral pain and the cuboid history). Fits the pattern: first-step stiffness that warms out, worse at faster pace, not bone. Training stays on the gated plan pending her treatment instructions."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-11T18:35:00Z-podiatrist-2",
+   "decisions": [
+    {
+     "id": "dec-2026-12-11-peroneal-mechanics",
+     "date": "2026-12-11",
+     "title": "Podiatrist: peroneal tenosynovitis; lateral loading + overworked toe extensors; custom orthotics recommended",
+     "body": "Tendon: peroneal (outside). Mechanics she saw: foot loads too much on the outside and slides laterally; toe extensor tendons visible — constantly pulling toes up (excess dorsiflexion effort). Recommended custom orthotics. Coaching view: a specific mechanical reason, so orthotics are credible — check insurance; if not covered, trial a firm OTC insert 4–6 weeks. Nothing new underfoot before HYROX 20 Dec; start after. Adds: toe/intrinsic foot work, lacing that relieves the top of the foot."
+    }
+   ]
   }
  ]
 }
