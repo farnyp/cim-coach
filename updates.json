@@ -4004,6 +4004,19 @@
      "details": "GATE (all three): Sat morning lateral foot ≤1 · inner-ankle check clean (10 single-leg heel raises on the left, no pain) · Friday walking normal. Any fail → all legs on the bike.\nwarm-up 1 km easy\n1 km @ 5:45 → Ski 1000\n1 km @ 5:45 → Sled push 50 m\n1 km @ 5:45 → Sled pull 50 m\n1 km @ 5:45 → BBJ 80 m\n5:45 = partner's race pace — dress rehearsal\nfoot or ankle > 2 during a run → finish that leg easy, rest on the bike\nlog splits + a foot/ankle reading after each run"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-11T18:25:00Z-podiatrist",
+   "decisions": [
+    {
+     "id": "dec-2026-12-11-podiatrist",
+     "date": "2026-12-11",
+     "title": "Podiatrist: likely tenosynovitis (fluid around a tendon)",
+     "body": "Francis's podiatrist assessment, 11 Dec: likely tenosynovitis — fluid/irritation in the sheath around a tendon. Tendon not yet confirmed in our notes (peroneal on the outside fits the 2-month lateral pain and the cuboid history). Fits the pattern: first-step stiffness that warms out, worse at faster pace, not bone. Training stays on the gated plan pending her treatment instructions."
+    }
+   ]
   }
  ]
 }
