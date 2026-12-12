@@ -4030,6 +4030,48 @@
      "body": "Tendon: peroneal (outside). Mechanics she saw: foot loads too much on the outside and slides laterally; toe extensor tendons visible — constantly pulling toes up (excess dorsiflexion effort). Recommended custom orthotics. Coaching view: a specific mechanical reason, so orthotics are credible — check insurance; if not covered, trial a firm OTC insert 4–6 weeks. Nothing new underfoot before HYROX 20 Dec; start after. Adds: toe/intrinsic foot work, lacing that relieves the top of the foot."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-12T19:55:00Z-sat-swap",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "15-5-18"
+     },
+     "status": "skipped",
+     "details": "skipped — swapped for a run with race-pace reps (Francis didn't feel like HYROX)."
+    },
+    {
+     "match": {
+      "date": "2026-12-12",
+      "kind": "run"
+     },
+     "create": 1,
+     "date": "2026-12-12",
+     "kind": "run",
+     "title": "Run/walk — 5 × (1 km / 2 min), last 2 @ 5:45",
+     "plannedKm": 5.0,
+     "zones": [
+      1,
+      2,
+      3
+     ],
+     "details": "GATE: morning foot ≤1 + 10 single-leg heel raises on the left clean\n5 × (1 km run / 2 min walk)\nreps 1–3 easy 6:40–7:00 · reps 4–5 @ 5:45 — the only race-pace test before the 20th\npace + cadence, not HR\nfoot > 2 → rest of the run easy\nfoot reading after each fast rep"
+    },
+    {
+     "match": {
+      "date": "2026-12-13",
+      "kind": "bike"
+     },
+     "create": 1,
+     "date": "2026-12-13",
+     "kind": "bike",
+     "title": "Easy ride — 60 min",
+     "details": "Z2, ~105–110 W, HR under ~140\nreplaces Friday's missed bike — don't make it harder"
+    }
+   ]
   }
  ]
 }
