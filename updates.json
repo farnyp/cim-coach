@@ -4091,6 +4091,25 @@
      "coach": "Easy reps 6:41 / 6:41 / 6:43. Fast reps: #4 5:40/km (HR 162 avg), #5 5:25 moving (5:46 incl. a ~20 s stop; HR 160). Cadence 181–183 on the fast reps vs 177–180 easy. First race-pace running since September — HR ~160 fresh, so expect 165–175 off the stations. Foot reading pending."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-12T22:45:00Z-sat-run-foot",
+   "activities": [
+    {
+     "stravaId": "21324416883",
+     "date": "2026-12-12",
+     "kind": "run",
+     "title": "Run/walk 5 × (1 km / 2 min), last 2 fast",
+     "km": 5.96,
+     "movingTime": 2479,
+     "avgHr": 144,
+     "maxHr": 177,
+     "status": "done",
+     "coach": "Easy reps 6:41 / 6:41 / 6:43. Fast reps: #4 5:40/km (HR 162), #5 5:25 moving (5:46 incl. a ~20 s stop; HR 160). Cadence 181–183 fast. Left foot: no pain at 5:40 — first time race pace hasn't flared it. Right foot: big-toe arch muscle tightening (gripping). Race pace 5:45 approved if Sunday morning ≤1."
+    }
+   ]
   }
  ]
 }
