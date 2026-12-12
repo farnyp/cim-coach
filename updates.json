@@ -4135,6 +4135,24 @@
      "remove": 1
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-12T22:55:00Z-sun-swim",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-13",
+      "kind": "swim"
+     },
+     "create": 1,
+     "date": "2026-12-13",
+     "kind": "swim",
+     "title": "Swim — easy (optional)",
+     "details": "30 min easy, all aerobic — counts as rest\nif the right arch cramps when kicking → pull buoy"
+    }
+   ]
   }
  ]
 }
