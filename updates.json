@@ -4178,6 +4178,19 @@
      }
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-13T21:00:00Z-545-approved",
+   "decisions": [
+    {
+     "id": "dec-2026-12-13-545-approved",
+     "date": "2026-12-13",
+     "title": "5:45 approved for HYROX race day",
+     "body": "Sat 12 Dec: reps 4–5 at 5:40 and 5:25 moving, no foot pain during; Sun morning foot clean. Race pace 5:45 (partner's call) stands. Bail-out unchanged: foot > 2 during a run → drop to ~6:15. Also: Francis reports a left knee issue above the kneecap (quad tendon area) — isometrics + step-downs added to rehab; monitor."
+    }
+   ]
   }
  ]
 }
