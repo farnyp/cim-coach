@@ -4153,6 +4153,31 @@
      "details": "30 min easy, all aerobic — counts as rest\nif the right arch cramps when kicking → pull buoy"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-13T06:10:00Z-sat-bike",
+   "activities": [
+    {
+     "stravaId": "21327005268",
+     "date": "2026-12-12",
+     "kind": "bike",
+     "title": "Zwift — 3 × 10 @ 150 W",
+     "movingTime": 2972,
+     "maxHr": 163,
+     "status": "done",
+     "coach": "3 × 10 @ 150 W, 85–91 rpm. HR settled ~157 / ~158 / ~159 — about 4 bpm higher than 4 Dec at the same power, expected 7 h after the race-pace run. Drift across blocks only ~2 bpm.",
+     "bike": {
+      "label": "3 × 10 steady",
+      "ftp": 195,
+      "work": {
+       "avgW": 150,
+       "avgHr": 158
+      }
+     }
+    }
+   ]
   }
  ]
 }
