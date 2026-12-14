@@ -4207,6 +4207,106 @@
      "coach": "Pull-ups 6/8/10, face pulls 3 × 15 @ 50. Knee: Spanish squat 3 × 45 s @ 150 lb cable, leg extension 3 × 10 @ 80. Foot: single-leg calf raise 2 × 15, balance 2 × 45 s. Eversion skipped."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-14T16:40:00Z-race-week",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-0-10"
+     },
+     "title": "Rehab — knee + foot",
+     "details": "after the spin\nSpanish squat 3 × 45 s · leg extension 3 × 10\nsingle-leg calf raise 2 × 15 · eversion 2 × 15 (left) · balance 2 × 45 s\neasy hangs / skill only — no muscle-up negatives this week"
+    },
+    {
+     "match": {
+      "pid": "16-0-11"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "date": "2026-12-14",
+      "kind": "bike"
+     },
+     "create": 1,
+     "date": "2026-12-14",
+     "kind": "bike",
+     "title": "Easy spin — 45–60 min",
+     "details": "Z2, ~105–110 W, HR under ~140"
+    },
+    {
+     "match": {
+      "pid": "16-1-12"
+     },
+     "title": "Race rehearsal — 3 × (1 km @ 5:45 + station)",
+     "plannedKm": 5.0,
+     "zones": [
+      2,
+      3
+     ],
+     "details": "with your partner if possible\nwarm-up 1 km easy\n3 rounds: 1 km @ 5:45 → station at race weight, ~half reps (sled push · wall balls · row)\npractise transitions + handoffs, not fitness\neasy jog to ~5 km total\nfoot ≥ 2 → jog the 1 km pieces"
+    },
+    {
+     "match": {
+      "pid": "16-2-13"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "pid": "16-3-14"
+     },
+     "title": "Openers — 35 min spin",
+     "details": "30–40 min easy, 3 × 1 min brisk (~90% FTP), 2 min easy between"
+    },
+    {
+     "match": {
+      "date": "2026-12-17",
+      "kind": "gym"
+     },
+     "create": 1,
+     "date": "2026-12-17",
+     "kind": "gym",
+     "title": "Light upper + prehab",
+     "details": "light upper, nothing to failure\ncalf raises · tib raises · Copenhagen plank 2 × 20 s\nno BBJ, lunges or wall balls"
+    },
+    {
+     "match": {
+      "date": "2026-12-18",
+      "kind": "swim"
+     },
+     "create": 1,
+     "date": "2026-12-18",
+     "kind": "swim",
+     "title": "Swim — easy (optional)",
+     "details": "20–30 min easy, or off"
+    },
+    {
+     "match": {
+      "pid": "16-5-15"
+     },
+     "title": "Shakeout — 15–20 min + strides",
+     "plannedKm": 2.5,
+     "details": "15–20 min easy jog + 3 relaxed strides\ncarbs up today — above training-day target"
+    },
+    {
+     "match": {
+      "pid": "16-6-16"
+     },
+     "details": "doubles · runs together at 5:45 (partner's pace)\nwarm-up: 10 min easy jog, a few wall balls, a short sled push\nask partner to open km 1 at ~6:00, settle to 5:45\nfoot > 2 during a run → both drop to ~6:15\nlegs left after lunges → push from run 6"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-14-race-week",
+     "date": "2026-12-14",
+     "title": "Race-week plan from the 13 Dec chat applied",
+     "body": "Mon spin + rehab · Tue race rehearsal 3 × (1 km @ 5:45 + station) · Wed rest · Thu openers + light upper/prehab · Fri swim or off · Sat shakeout + carbs · Sun HYROX. Replaces the older week-16 template (upper/swim Mon, run Tue, sharpener Wed). The other chat's flag that 5:45 was 'a minute faster than anything recent' is superseded by Sat 12 Dec (5:40 and 5:25 reps, no foot pain)."
+    }
+   ]
   }
  ]
 }
