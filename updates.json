@@ -4372,6 +4372,29 @@
      "body": "Left knee (above kneecap) flared at the end of Monday's spin; foot tenosynovitis still managed. Tue = rehab + light upper, Spanish squat load cut to 90–100 lb. Thu openers switched from spin to a short easy run with 3 × 1 min @ 5:45 (gated) so the race isn't the first run in 8 days."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-15T06:00:00Z-tue-run",
+   "prescriptions": [
+    {
+     "match": {
+      "date": "2026-12-15",
+      "kind": "run"
+     },
+     "create": 1,
+     "date": "2026-12-15",
+     "kind": "run",
+     "title": "Easy run/walk — 5 × (6 / 1)",
+     "plannedKm": 4.8,
+     "zones": [
+      1,
+      2
+     ],
+     "details": "GATE: foot ≤1, knee quiet on stairs\n5 × (6 min run / 1 min walk) at 6:40–7:00\nno pace work — Thursday has the pick-ups\nrehab + light upper after"
+    }
+   ]
   }
  ]
 }
