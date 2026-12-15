@@ -4307,6 +4307,30 @@
      "body": "Mon spin + rehab · Tue race rehearsal 3 × (1 km @ 5:45 + station) · Wed rest · Thu openers + light upper/prehab · Fri swim or off · Sat shakeout + carbs · Sun HYROX. Replaces the older week-16 template (upper/swim Mon, run Tue, sharpener Wed). The other chat's flag that 5:45 was 'a minute faster than anything recent' is superseded by Sat 12 Dec (5:40 and 5:25 reps, no foot pain)."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-15T05:45:00Z-mon-spin",
+   "activities": [
+    {
+     "stravaId": "21349879671",
+     "date": "2026-12-14",
+     "kind": "bike",
+     "title": "Zwift — easy hour",
+     "movingTime": 3628,
+     "status": "done",
+     "coach": "60 min easy, 84 rpm. Left knee (above the kneecap) acted up near the end, gone quickly after. Day after the first heavy Spanish squats (3 × 45 s @ 150). Check saddle height; knee gate added to Tuesday's rehearsal."
+    }
+   ],
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-1-12"
+     },
+     "details": "GATE: foot ≤1 AND knee quiet on stairs in the morning\nwith your partner if possible\nwarm-up 1 km easy\n3 rounds: 1 km @ 5:45 → station at race weight, ~half reps (sled push · wall balls · row)\npractise transitions + handoffs, not fitness\neasy jog to ~5 km total\nfoot ≥ 2 → jog the 1 km pieces · knee > 3 on sled/wall balls → swap that station for row"
+    }
+   ]
   }
  ]
 }
