@@ -4331,6 +4331,47 @@
      "details": "GATE: foot ≤1 AND knee quiet on stairs in the morning\nwith your partner if possible\nwarm-up 1 km easy\n3 rounds: 1 km @ 5:45 → station at race weight, ~half reps (sled push · wall balls · row)\npractise transitions + handoffs, not fitness\neasy jog to ~5 km total\nfoot ≥ 2 → jog the 1 km pieces · knee > 3 on sled/wall balls → swap that station for row"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-15T05:55:00Z-tue-rest",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-1-12"
+     },
+     "remove": 1
+    },
+    {
+     "match": {
+      "date": "2026-12-15",
+      "kind": "gym"
+     },
+     "create": 1,
+     "date": "2026-12-15",
+     "kind": "gym",
+     "title": "Rehab + light upper",
+     "details": "KNEE: Spanish squat 3 × 45 s @ 90–100 lb (not 150) · leg extension iso 2 × 30 s\nFOOT: eversion 2 × 15 (left) · single-leg calf raise 2 × 12 · balance 2 × 45 s\nUPPER (light): pull-ups 3 × 6 · face pulls 2 × 15 · push-ups 2 × 12\nnothing to failure"
+    },
+    {
+     "match": {
+      "pid": "16-3-14"
+     },
+     "kind": "run",
+     "title": "Openers — easy run + pick-ups",
+     "plannedKm": 3.5,
+     "details": "GATE: foot ≤1, knee quiet on stairs\n15 min easy (6:40–7:00) then 3 × 1 min @ 5:45, 2 min walk between\nso race day isn't your first run in 8 days\nknee or foot > 2 → spin 30 min instead"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-14-tue-rest",
+     "date": "2026-12-14",
+     "title": "Race rehearsal dropped for rest + rehab (Francis's call)",
+     "body": "Left knee (above kneecap) flared at the end of Monday's spin; foot tenosynovitis still managed. Tue = rehab + light upper, Spanish squat load cut to 90–100 lb. Thu openers switched from spin to a short easy run with 3 × 1 min @ 5:45 (gated) so the race isn't the first run in 8 days."
+    }
+   ]
   }
  ]
 }
