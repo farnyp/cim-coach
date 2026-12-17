@@ -4441,6 +4441,19 @@
      "details": "GATE: foot ≤1, knee ≤2 on stairs\n15 min easy (6:40–7:00) then 3 × 1 min @ 5:45, 2 min walk between\nbefore: leg extension iso 3 × 45 s (or wall sit) — calms the knee for ~an hour\nknee or foot > 2 → spin 30 min instead"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-17T21:20:00Z-fast-lane",
+   "decisions": [
+    {
+     "id": "dec-2026-12-17-fast-lane",
+     "date": "2026-12-17",
+     "title": "Post-HYROX fast lane agreed, conditional on race outcome",
+     "body": "Francis: if HYROX goes well, speed up the mileage ramp a little. 'Goes well' = Mon 21 + Tue 22 mornings foot ≤1, knee no worse than now on stairs, no ankle trouble. Then: skip 5×(5/1) and 4×(8/1) — Tue 22 Dec 3×(12/1), Sat 26 2×(18/1), continuous 30/30/40 min the week of 28 Dec (one week early). Weeks from 11 Jan unchanged, so the gain is an extra week of continuous base before the long runs, not a steeper back half. Imaging condition met by the podiatrist (tenosynovitis, not bone). Apply on Mon 21 Dec."
+    }
+   ]
   }
  ]
 }
