@@ -4454,6 +4454,27 @@
      "body": "Francis: if HYROX goes well, speed up the mileage ramp a little. 'Goes well' = Mon 21 + Tue 22 mornings foot ≤1, knee no worse than now on stairs, no ankle trouble. Then: skip 5×(5/1) and 4×(8/1) — Tue 22 Dec 3×(12/1), Sat 26 2×(18/1), continuous 30/30/40 min the week of 28 Dec (one week early). Weeks from 11 Jan unchanged, so the gain is an extra week of continuous base before the long runs, not a steeper back half. Imaging condition met by the podiatrist (tenosynovitis, not bone). Apply on Mon 21 Dec."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-18T05:30:00Z-race-band",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-6-16"
+     },
+     "details": "doubles · pace band 5:20–5:45 (Francis's call), agreed with partner Saturday\nkm 1–2: 5:40–5:45 · km 3–6: 5:30–5:40 · km 7–8: open up toward 5:20 only if foot quiet\nwarm-up: 10 min easy jog, knee iso/wall sit 2 × 45 s, a few wall balls, short sled push\nfoot > 2 during a run → both drop to ~6:15\nno Aleve before — after, with food and water, if needed"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "dec-2026-12-17-race-band",
+     "date": "2026-12-17",
+     "title": "HYROX run band 5:20–5:45, negative split",
+     "body": "Thu openers ran 5:10 / 5:00 / 4:45 for 1 min (prescribed 5:45), felt fine. Francis prefers a 5:20–5:45 band given uncertainty over partner's pace. Structured as a negative split: 5:40–5:45 early, 5:30–5:40 middle, toward 5:20 for the last 2 km only if the foot is quiet. 6:15 bail-out unchanged. Third session running faster than prescribed (6 Dec, 12 Dec, 17 Dec) — noted."
+    }
+   ]
   }
  ]
 }
