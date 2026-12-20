@@ -456,7 +456,7 @@ window.storage = {
 
 <div class="sheet" id="sheet-s" role="dialog" aria-modal="true" aria-label="Sync">
   <div class="sheet-h"><h3>Sync</h3><button class="btn ghost" data-close>Close</button></div>
-  <div class="hint">build 2026-12-07 post-hyrox · Refresh pulls Claude's updates from updates.json in the app's own repo — nothing to set up. The gist ID below is only for the cloud backup and as a fallback route.</div>
+  <div class="hint">build 2026-12-19 decisions-fix · Refresh pulls Claude's updates from updates.json in the app's own repo — nothing to set up. The gist ID below is only for the cloud backup and as a fallback route.</div>
   <div class="fld"><label>Gist ID</label>
     <input id="s-url" placeholder="paste gist ID" autocomplete="off" spellcheck="false"></div>
   <div class="fld"><label>Cloud backup token (gist scope only)</label>
@@ -960,7 +960,7 @@ function repTarget(reps,z){
   return n+' × '+(dist>=1000?(dist/1000)+' km':dist+' m')+' in '+s2hms(lo)+'–'+s2hms(hi);
 }
 
-const BUILD='2026-12-07 post-hyrox';
+const BUILD='2026-12-19 decisions-fix';
 /* Self-update: the page itself can be cached by iOS standalone webapps with no
    address bar to force a reload. version.json is fetched no-store on every boot;
    if the deployed build differs from this file, reload once with a cache-busting
@@ -1773,8 +1773,8 @@ function renderLog(){
     var d=S.decisions.slice().reverse();
     if(!d.length){b.innerHTML='<div class="empty">No decisions yet.</div>';return;}
     h=d.map(function(x){return '<div class="entry dec"><div class="meta">'+esc(x.date||'')+
-      (x.rule?' · '+esc(x.rule):'')+'</div><h4>'+esc(x.change||'')+'</h4>'+
-      (x.evidence?'<p>'+esc(x.evidence)+'</p>':'')+'</div>';}).join('');
+      (x.rule?' · '+esc(x.rule):'')+'</div><h4>'+esc(x.change||x.title||'')+'</h4>'+
+      ((x.evidence||x.body)?'<p>'+esc(x.evidence||x.body)+'</p>':'')+'</div>';}).join('');
   }else{
     var mh=(S.mpHistory||[]).slice().reverse();
     if(!mh.length){b.innerHTML='<div class="empty">No marathon-pace history yet.</div>';return;}
