@@ -4591,6 +4591,28 @@
      "coach": "Treadmill: 15 min easy, then 3 × 1 min pick-ups (ran 5:10 / 5:00 / 4:45 per Francis; watch distance indoors is approximate), 5 min cool-down. Foot fine next morning."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-21T07:30:00Z-hyrox-dedupe",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-6-16"
+     },
+     "remove": 1,
+     "force": 1
+    },
+    {
+     "match": {
+      "date": "2026-12-20",
+      "kind": "race",
+      "title": "HYROX Doubles — 1:20:42"
+     },
+     "actualKm": 10.1
+    }
+   ]
   }
  ]
 }
