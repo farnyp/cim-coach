@@ -4500,6 +4500,52 @@
      "details": "Z1–Z2, ~95–105 W, 90 rpm, no efforts\nknee chirps → stop early"
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-21T06:50:00Z-hyrox-race",
+   "activities": [
+    {
+     "stravaId": "21392955487",
+     "date": "2026-12-18",
+     "kind": "bike",
+     "title": "Zwift — easy 40 min",
+     "movingTime": 2424,
+     "status": "done",
+     "coach": "Pre-race easy spin, 86 rpm."
+    },
+    {
+     "stravaId": "21416128052",
+     "date": "2026-12-20",
+     "kind": "race",
+     "title": "HYROX Doubles — 1:20:42",
+     "km": 8,
+     "movingTime": 4842,
+     "avgHr": 169,
+     "maxHr": 195,
+     "status": "done",
+     "coach": "HYROX Vancouver, Doubles Men 25–29 with Austin Cho: 1:20:42 — #622 overall, #117 AG, top 40%. 8:35 faster than Dec 2025 (89:17) and 3:53 under the 21 Nov sim (84:35, bike legs). Running 46:45 (avg 5:50), stations 26:56, Roxzone 7:08 (rank 308 — best part). Runs: 3:12 (short) / 5:35 / 5:57 / 6:10 / 6:53 / 6:04 / 6:02 / 6:52 — positive split; the two slow ones come straight after BBJ and lunges. Stations by rank: wall balls 4:04 (405), BBJ 3:08 (490), sled pull 3:18 (535), farmers 1:43 (598), sled push 2:01 (603), lunges 3:31 (678), ski 4:18 (964), row 4:53 (985). HR avg 169 / max 195 (watch file includes warm-up)."
+    }
+   ],
+   "benchmarks": [
+    {
+     "id": "bm-2026-12-20-hyrox-race",
+     "date": "2026-12-20",
+     "name": "HYROX Doubles Men (Vancouver)",
+     "result": "1:20:42",
+     "note": "#622 OV · #117 AG · top 40.1% · run 46:45 · stations 26:56 · roxzone 7:08"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "an-2026-12-20-hyrox",
+     "date": "2026-12-20",
+     "source": "HYROX results",
+     "title": "HYROX Doubles 1:20:42 — engine fine, runs faded after BBJ and lunges, ergs the weakest stations",
+     "summary": "Opened run 2 at 5:35 (faster than the 5:40–5:45 plan) and faded to 6:53 after BBJ and 6:52 after lunges. Runs 6–7 held ~6:03. Ergs ranked worst (ski 964, row 985); wall balls (405), BBJ (490) and Roxzone (308) best. Takeaways for next HYROX: start slower, train runs off lunges/BBJ (compromised running), and the ski/row are where time is cheapest to find."
+    }
+   ]
   }
  ]
 }
