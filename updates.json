@@ -4546,6 +4546,19 @@
      "summary": "Opened run 2 at 5:35 (faster than the 5:40–5:45 plan) and faded to 6:53 after BBJ and 6:52 after lunges. Runs 6–7 held ~6:03. Ergs ranked worst (ski 964, row 985); wall balls (405), BBJ (490) and Roxzone (308) best. Takeaways for next HYROX: start slower, train runs off lunges/BBJ (compromised running), and the ski/row are where time is cheapest to find."
     }
    ]
+  },
+  {
+   "type": "cim-coach-update",
+   "v": 5,
+   "updateId": "2026-12-21T06:55:00Z-hyrox-km",
+   "prescriptions": [
+    {
+     "match": {
+      "pid": "16-6-16"
+     },
+     "actualKm": 10.1
+    }
+   ]
   }
  ]
 }
